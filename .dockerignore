@@ -1,0 +1,8 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.env
+main_backup*.py
+.pytest_cache/

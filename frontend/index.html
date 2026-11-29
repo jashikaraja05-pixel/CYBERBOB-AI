@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#081321">
+    <title>CYBERBOB AI | Digital Safety Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#"><span class="brand-icon">C</span> CYBERBOB <span>AI</span></a>
+        <div class="status"><span></span> Protection assistant online</div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="eyebrow">YOUR DIGITAL SAFETY COMPANION</div>
+            <h1>Think before you <span>click.</span></h1>
+            <p>Understand suspicious messages, payment requests and links before taking action.</p>
+<div class="cyber-shield">
+    <div class="shield-ring ring-one"></div>
+    <div class="shield-ring ring-two"></div>
+    <div class="shield-core">
+        <span>SAFE</span>
+        <small>CYBER PROTECTION</small>
+    </div>
+    <div class="shield-spark spark-one"></div>
+    <div class="shield-spark spark-two"></div>
+</div>
+        </section>
+
+        <section class="analyzer card">
+            <div class="section-heading">
+                <div>
+                    <h2>Message Analyzer</h2>
+                    <p>Paste a suspicious message or describe what happened.</p>
+                </div>
+                <span class="shield">CYBER</span>
+            </div>
+
+            <label for="languageSelect" class="language-label">Choose Language</label>
+<select id="languageSelect" class="language-select">
+    <option value="en">English</option>
+    <option value="ta">Tamil</option>
+    <option value="hi">Hindi</option>
+</select>
+<textarea id="messageInput" placeholder="Example: Your bank account will be blocked. Share your OTP immediately..."></textarea>
+
+            <div class="actions">
+                <button class="voice-btn" id="voiceBtn">Speak</button>
+                <button class="analyze-btn" id="analyzeBtn">Analyze message</button>
+                <button class="clear-btn" id="clearBtn">Clear</button>
+            </div>
+            <p class="voice-note" id="voiceStatus">Voice input availability depends on your browser and language support.</p>
+        </section>
+
+        <section class="result card" id="resultSection" hidden>
+            <div class="result-heading">
+                <h2>Security Analysis</h2>
+                <span id="riskBadge" class="risk-badge">UNKNOWN</span>
+            </div>
+            <p id="resultMessage"></p>
+            <h3>Detected indicators</h3>
+            <div id="indicators" class="indicators"></div>
+
+<div class="url-results">
+    <h3>Detected URLs</h3>
+    <div id="detectedUrls"></div>
+    <p id="urlWarnings"></p>
+</div>
+            <div class="recommendation">
+                <strong>Recommended action</strong>
+                <p id="recommendationText"></p>
+            </div>
+            <p class="disclaimer">This is an initial rule-based assessment, not a guarantee that a message is safe or fraudulent.</p>
+            <button id="speakResultBtn" class="voice-btn">Read result aloud</button>
+        </section>
+
+        <section class="safety-note">
+            <span>AI</span>
+            <div><strong>Your safety comes first.</strong><p>Never share OTPs, passwords, PINs or banking credentials with anyone.</p></div>
+        </section>
+    </main>
+
+    <footer>CYBERBOB AI · Built for a safer digital India</footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
