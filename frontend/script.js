@@ -11,6 +11,19 @@ const voiceBtn = document.getElementById("voiceBtn");
 const voiceStatus = document.getElementById("voiceStatus");
 const speakResultBtn = document.getElementById("speakResultBtn");
 const languageSelect = document.getElementById("languageSelect");
+const autoAnalyzeToggle = document.getElementById("autoAnalyzeToggle");
+let autoAnalyzeTimer;
+
+messageInput.addEventListener("input", () => {
+    if (!autoAnalyzeToggle || !autoAnalyzeToggle.checked) return;
+
+    clearTimeout(autoAnalyzeTimer);
+    autoAnalyzeTimer = setTimeout(() => {
+        if (messageInput.value.trim() && !analyzeBtn.disabled) {
+            analyzeBtn.click();
+        }
+    }, 1500);
+});
 
 analyzeBtn.addEventListener("click", async () => {
     const message = messageInput.value.trim();
@@ -116,6 +129,7 @@ if (SpeechRecognition) {
 
     recognition.onresult = event => {
         messageInput.value = event.results[0][0].transcript;
+        messageInput.dispatchEvent(new Event("input", { bubbles: true }));
         voiceStatus.textContent = "Voice captured. Click Analyze message.";
     };
 
@@ -167,6 +181,7 @@ clearBtn.addEventListener("click", () => {
     indicators.replaceChildren();
     voiceStatus.textContent = "Voice input availability depends on your browser and language support.";
 });
+
 
 
 
