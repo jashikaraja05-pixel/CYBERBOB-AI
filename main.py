@@ -239,10 +239,10 @@ def analyze_message(request: MessageRequest):
         ]
 
         tamil_threats = [
-            '??????? ??????? ????? ????????????????',
-            '??????? ??????? ????????????????',
-            '???? ??????? ????????????????',
-            '??????? ????? ????????????????',
+            '\u0bae\u0bbf\u0ba9\u0bcd\u0b9a\u0bbe\u0bb0 \u0b87\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0b87\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba4\u0bc1\u0ba3\u0bcd\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd',
+            '\u0bae\u0bbf\u0ba9\u0bcd\u0b9a\u0bbe\u0bb0 \u0b87\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0ba4\u0bc1\u0ba3\u0bcd\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd',
+            '\u0bae\u0bbf\u0ba9\u0bcd \u0b87\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0ba4\u0bc1\u0ba3\u0bcd\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd',
+            '\u0b87\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0b87\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba4\u0bc1\u0ba3\u0bcd\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd',
         ]
 
         tamil_payment = [
@@ -308,10 +308,10 @@ def analyze_message(request: MessageRequest):
         ]
 
         hindi_threats = [
-            '????? ??????? ?? ??? ???? ?????',
-            '????? ??????? ??? ???? ?????',
-            '????? ??? ?? ?????',
-            '??????? ?? ??? ???? ?????',
+            '\u092c\u093f\u091c\u0932\u0940 \u0915\u0928\u0947\u0915\u094d\u0936\u0928 \u0906\u091c \u0915\u093e\u091f \u0926\u093f\u092f\u093e \u091c\u093e\u090f\u0917\u093e',
+            '\u092c\u093f\u091c\u0932\u0940 \u0915\u0928\u0947\u0915\u094d\u0936\u0928 \u0915\u093e\u091f \u0926\u093f\u092f\u093e \u091c\u093e\u090f\u0917\u093e',
+            '\u092c\u093f\u091c\u0932\u0940 \u0915\u093e\u091f \u0926\u0940 \u091c\u093e\u090f\u0917\u0940',
+            '\u0915\u0928\u0947\u0915\u094d\u0936\u0928 \u0906\u091c \u0915\u093e\u091f \u0926\u093f\u092f\u093e \u091c\u093e\u090f\u0917\u093e',
         ]
 
         hindi_payment = [
